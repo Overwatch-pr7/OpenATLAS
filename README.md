@@ -2,6 +2,7 @@
 
 A lightweight desktop application similar to professional motorsport telemetry software (McLaren ATLAS, MoTeC i2 Pro) built with C# and .NET 10
 OpenATLAS compares your racing simulator laps against real Formula 1 telemetry in real time, showing exactly where you gain or lose time -- meter by meter.
+<img width="1917" height="1077" alt="app_test" src="https://github.com/user-attachments/assets/64ca66f7-27d3-491a-9bfb-441fa1d01cb5" />
 
 ---
 
