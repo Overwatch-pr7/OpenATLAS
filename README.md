@@ -65,6 +65,7 @@ My Laps/<Grand Prix>/<lap>.parquet                (your recorded / imported laps
 3. `LiveRenderLoop` runs on the UI thread at 60 frames per second. Each frame it copies the newest samples out of the buffer, updates the charts and readouts, and redraws once. The game never talks to the UI directly, so a burst of packets can't freeze the window.
 
 Windows rounds timers to its ~15.6 ms clock tick, so a plain 16 ms timer only runs at ~31 Hz. The listener requests 1 ms timer resolution while it runs, and the render loop polls every 5 ms and paces frames with a stopwatch; both measure ~60 Hz.
+<img width="10717" height="9989" alt="diagram" src="https://github.com/user-attachments/assets/34af1f48-fab8-4c3b-9681-5dc87ab8d7a4" />
 
 ---
 
